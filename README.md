@@ -113,7 +113,7 @@ fun_fact:
 <tr>
 <td width="50%">
 
-### 🎓🤖 College Chatbot (https://github.com/anurag-arun/college-chatbot)
+### 🎓🤖 <a href="https://github.com/anurag-arun/college-chatbot" target="_blank">College Chatbot</a>
 
 - Offline NLP Engine
 - Dynamic Content Mapping
@@ -125,7 +125,7 @@ fun_fact:
 
 <td width="50%">
 
-### 🌐 Expense Tracker (https://github.com/anurag-arun/Expense-tracker)
+### 🌐 <a href="https://github.com/anurag-arun/Expense-tracker" target="_blank">Expense Tracker</a>
 
 - Interactive Terminal Workflow
 - Live Stream Accounting
@@ -139,7 +139,7 @@ fun_fact:
 <tr>
 <td width="50%"> 
 
-### 🏡 Grama Angana (Android App) (https://github.com/anurag-arun/Grama-Angana)
+### 🏡 <a href="https://github.com/anurag-arun/Grama-Angana" target="_blank">Grama Angana (Android App)</a>
 
 - MVVM Architecture
 - Hybrid Data Persistence
