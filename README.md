@@ -15,7 +15,7 @@
 ## 🚀 About Me
 
 
-```yaml
+
 name: Anurag
 located_in: India 🇮🇳
 current_focus:
